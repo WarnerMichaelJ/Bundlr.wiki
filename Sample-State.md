@@ -1,19 +1,18 @@
 {
   entities: {
+
     blogs: {
       1: {
         id: 1,
           author_id: 1,
             name: Wonderboy’s Blog,
               Description: “Dallas Mavericks Star’s Blog”,
-
       },
       2: {
         id: 2,
           author_id: 2,
             name: Jaren Jackson Jr.’s Amazing Blog,
               description: “Repping Memphis Grizzlies all day everyday”,
-
       },
       users: {
         1: {
@@ -71,5 +70,3 @@
         }
       }
     }
-  }
-}
