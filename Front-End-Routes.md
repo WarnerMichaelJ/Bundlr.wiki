@@ -1,5 +1,5 @@
 * /
-        * LandingPage
+	* LandingPage
 * /login
 	* LoginForm
 * /signup
