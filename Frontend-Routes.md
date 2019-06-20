@@ -2,7 +2,7 @@
 	* LandingPage
 * /login
 	* LoginForm
-* /signup
+* /JoinTheClub
 	* SignUpForm
 * /feed
 	* PostsIndex
